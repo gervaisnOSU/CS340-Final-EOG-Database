@@ -1,0 +1,1512 @@
+PS C:\Users\zylok\Desktop\School\11 Fall 2026\340 - Data\ProjectGroup35_Step5_FINAL\src> python cli.py
+
+--- Resetting database to default state ---
+Database reset successfully.
+
+--- Users (Order By: First Name) ---
+
+userId: 1
+firstName: Alex
+lastName: Johnson
+userName: alexj
+email: alex@example.com
+billingAddress: 123 Main St
+city: Hillsboro
+country: USA
+
+userId: 4
+firstName: Casey
+lastName: Rivera
+userName: caseyr
+email: casey@example.com
+billingAddress: 18 Cedar St
+city: Salem
+country: USA
+
+userId: 3
+firstName: Jordan
+lastName: Brown
+userName: jordanb
+email: jordan@example.com
+billingAddress: 789 Pine Rd
+city: London
+country: UK
+
+userId: 2
+firstName: Taylor
+lastName: Smith
+userName: taylors
+email: taylor@example.com
+billingAddress: 456 Oak Ave
+city: Ottawa
+country: Canada
+
+--- Users (Order By: Last Name) ---
+
+userId: 3
+firstName: Jordan
+lastName: Brown
+userName: jordanb
+email: jordan@example.com
+billingAddress: 789 Pine Rd
+city: London
+country: UK
+
+userId: 1
+firstName: Alex
+lastName: Johnson
+userName: alexj
+email: alex@example.com
+billingAddress: 123 Main St
+city: Hillsboro
+country: USA
+
+userId: 4
+firstName: Casey
+lastName: Rivera
+userName: caseyr
+email: casey@example.com
+billingAddress: 18 Cedar St
+city: Salem
+country: USA
+
+userId: 2
+firstName: Taylor
+lastName: Smith
+userName: taylors
+email: taylor@example.com
+billingAddress: 456 Oak Ave
+city: Ottawa
+country: Canada
+
+--- Users (Order By: ID) ---
+
+userId: 1
+firstName: Alex
+lastName: Johnson
+userName: alexj
+email: alex@example.com
+billingAddress: 123 Main St
+city: Hillsboro
+country: USA
+
+userId: 2
+firstName: Taylor
+lastName: Smith
+userName: taylors
+email: taylor@example.com
+billingAddress: 456 Oak Ave
+city: Ottawa
+country: Canada
+
+userId: 3
+firstName: Jordan
+lastName: Brown
+userName: jordanb
+email: jordan@example.com
+billingAddress: 789 Pine Rd
+city: London
+country: UK
+
+userId: 4
+firstName: Casey
+lastName: Rivera
+userName: caseyr
+email: casey@example.com
+billingAddress: 18 Cedar St
+city: Salem
+country: USA
+
+--- Carts (Order By: User ID) ---
+
+cartId: 1
+userId: 1
+
+cartId: 2
+userId: 2
+
+cartId: 3
+userId: 3
+
+--- Carts (Order By: Cart ID) ---
+
+cartId: 1
+userId: 1
+
+cartId: 2
+userId: 2
+
+cartId: 3
+userId: 3
+
+--- CartGames (Order By: Cart ID) ---
+
+cartGameId: 1
+cartId: 1
+gameId: 2
+
+cartGameId: 4
+cartId: 1
+gameId: 5
+
+cartGameId: 2
+cartId: 2
+gameId: 3
+
+cartGameId: 5
+cartId: 2
+gameId: 5
+
+cartGameId: 3
+cartId: 3
+gameId: 1
+
+cartGameId: 6
+cartId: 3
+gameId: 4
+
+--- CartGames (Order By: Game ID) ---
+
+cartGameId: 3
+cartId: 3
+gameId: 1
+
+cartGameId: 1
+cartId: 1
+gameId: 2
+
+cartGameId: 2
+cartId: 2
+gameId: 3
+
+cartGameId: 6
+cartId: 3
+gameId: 4
+
+cartGameId: 4
+cartId: 1
+gameId: 5
+
+cartGameId: 5
+cartId: 2
+gameId: 5
+
+--- CartGames (Order By: CartGame ID) ---
+
+cartGameId: 1
+cartId: 1
+gameId: 2
+
+cartGameId: 2
+cartId: 2
+gameId: 3
+
+cartGameId: 3
+cartId: 3
+gameId: 1
+
+cartGameId: 4
+cartId: 1
+gameId: 5
+
+cartGameId: 5
+cartId: 2
+gameId: 5
+
+cartGameId: 6
+cartId: 3
+gameId: 4
+
+--- Games (Order By: Publisher ID) ---
+
+gameId: 1
+publisherId: 1
+gameName: Shadow Realms
+releaseDate: 2024-03-15
+price: 29.99
+
+gameId: 4
+publisherId: 1
+gameName: Ember Coast
+releaseDate: 2026-02-12
+price: 24.99
+
+gameId: 2
+publisherId: 2
+gameName: Starbound Trails
+releaseDate: 2023-08-22
+price: 39.99
+
+gameId: 5
+publisherId: 2
+gameName: Silent Orbit
+releaseDate: None
+price: 14.99
+
+gameId: 3
+publisherId: 3
+gameName: Dungeon Keepers
+releaseDate: 2025-01-10
+price: 19.99
+
+--- Games (Order By: Game Name) ---
+
+gameId: 3
+publisherId: 3
+gameName: Dungeon Keepers
+releaseDate: 2025-01-10
+price: 19.99
+
+gameId: 4
+publisherId: 1
+gameName: Ember Coast
+releaseDate: 2026-02-12
+price: 24.99
+
+gameId: 1
+publisherId: 1
+gameName: Shadow Realms
+releaseDate: 2024-03-15
+price: 29.99
+
+gameId: 5
+publisherId: 2
+gameName: Silent Orbit
+releaseDate: None
+price: 14.99
+
+gameId: 2
+publisherId: 2
+gameName: Starbound Trails
+releaseDate: 2023-08-22
+price: 39.99
+
+--- Games (Order By: Game ID) ---
+
+gameId: 1
+publisherId: 1
+gameName: Shadow Realms
+releaseDate: 2024-03-15
+price: 29.99
+
+gameId: 2
+publisherId: 2
+gameName: Starbound Trails
+releaseDate: 2023-08-22
+price: 39.99
+
+gameId: 3
+publisherId: 3
+gameName: Dungeon Keepers
+releaseDate: 2025-01-10
+price: 19.99
+
+gameId: 4
+publisherId: 1
+gameName: Ember Coast
+releaseDate: 2026-02-12
+price: 24.99
+
+gameId: 5
+publisherId: 2
+gameName: Silent Orbit
+releaseDate: None
+price: 14.99
+
+--- Orders (Order By: User ID) ---
+
+orderId: 1
+userId: 1
+orderDate: 2026-10-01 10:30:00
+
+orderId: 4
+userId: 1
+orderDate: 2026-10-05 09:00:00
+
+orderId: 2
+userId: 2
+orderDate: 2026-10-02 14:15:00
+
+orderId: 5
+userId: 2
+orderDate: 2026-10-06 12:00:00
+
+orderId: 3
+userId: 3
+orderDate: 2026-10-03 18:45:00
+
+--- Orders (Order By: Date) ---
+
+orderId: 1
+userId: 1
+orderDate: 2026-10-01 10:30:00
+
+orderId: 2
+userId: 2
+orderDate: 2026-10-02 14:15:00
+
+orderId: 3
+userId: 3
+orderDate: 2026-10-03 18:45:00
+
+orderId: 4
+userId: 1
+orderDate: 2026-10-05 09:00:00
+
+orderId: 5
+userId: 2
+orderDate: 2026-10-06 12:00:00
+
+--- Orders (Order By: Order ID) ---
+
+orderId: 1
+userId: 1
+orderDate: 2026-10-01 10:30:00
+
+orderId: 2
+userId: 2
+orderDate: 2026-10-02 14:15:00
+
+orderId: 3
+userId: 3
+orderDate: 2026-10-03 18:45:00
+
+orderId: 4
+userId: 1
+orderDate: 2026-10-05 09:00:00
+
+orderId: 5
+userId: 2
+orderDate: 2026-10-06 12:00:00
+
+--- OrderGames (Order By: Order ID) ---
+
+orderGameId: 1
+orderId: 1
+gameId: 1
+salePrice: 29.99
+
+orderGameId: 4
+orderId: 1
+gameId: 4
+salePrice: 19.99
+
+orderGameId: 2
+orderId: 2
+gameId: 2
+salePrice: 39.99
+
+orderGameId: 5
+orderId: 2
+gameId: 1
+salePrice: 24.99
+
+orderGameId: 3
+orderId: 3
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 6
+orderId: 4
+gameId: 2
+salePrice: 29.99
+
+orderGameId: 7
+orderId: 4
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 8
+orderId: 5
+gameId: 4
+salePrice: 24.99
+
+--- OrderGames (Order By: Game ID) ---
+
+orderGameId: 1
+orderId: 1
+gameId: 1
+salePrice: 29.99
+
+orderGameId: 5
+orderId: 2
+gameId: 1
+salePrice: 24.99
+
+orderGameId: 2
+orderId: 2
+gameId: 2
+salePrice: 39.99
+
+orderGameId: 6
+orderId: 4
+gameId: 2
+salePrice: 29.99
+
+orderGameId: 3
+orderId: 3
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 7
+orderId: 4
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 4
+orderId: 1
+gameId: 4
+salePrice: 19.99
+
+orderGameId: 8
+orderId: 5
+gameId: 4
+salePrice: 24.99
+
+--- OrderGames (Order By: OrderGame ID) ---
+
+orderGameId: 1
+orderId: 1
+gameId: 1
+salePrice: 29.99
+
+orderGameId: 2
+orderId: 2
+gameId: 2
+salePrice: 39.99
+
+orderGameId: 3
+orderId: 3
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 4
+orderId: 1
+gameId: 4
+salePrice: 19.99
+
+orderGameId: 5
+orderId: 2
+gameId: 1
+salePrice: 24.99
+
+orderGameId: 6
+orderId: 4
+gameId: 2
+salePrice: 29.99
+
+orderGameId: 7
+orderId: 4
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 8
+orderId: 5
+gameId: 4
+salePrice: 24.99
+
+--- Add OrderGame ---
+Rows affected: 1
+
+--- OrderGames After Insert ---
+
+orderGameId: 1
+orderId: 1
+gameId: 1
+salePrice: 29.99
+
+orderGameId: 2
+orderId: 2
+gameId: 2
+salePrice: 39.99
+
+orderGameId: 3
+orderId: 3
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 4
+orderId: 1
+gameId: 4
+salePrice: 19.99
+
+orderGameId: 5
+orderId: 2
+gameId: 1
+salePrice: 24.99
+
+orderGameId: 6
+orderId: 4
+gameId: 2
+salePrice: 29.99
+
+orderGameId: 7
+orderId: 4
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 8
+orderId: 5
+gameId: 4
+salePrice: 24.99
+
+orderGameId: 9
+orderId: 1
+gameId: 2
+salePrice: 29.99
+
+--- Update OrderGame ---
+Rows affected: 1
+
+--- OrderGames After Update ---
+
+orderGameId: 1
+orderId: 1
+gameId: 3
+salePrice: 29.99
+
+orderGameId: 2
+orderId: 2
+gameId: 2
+salePrice: 39.99
+
+orderGameId: 3
+orderId: 3
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 4
+orderId: 1
+gameId: 4
+salePrice: 19.99
+
+orderGameId: 5
+orderId: 2
+gameId: 1
+salePrice: 24.99
+
+orderGameId: 6
+orderId: 4
+gameId: 2
+salePrice: 29.99
+
+orderGameId: 7
+orderId: 4
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 8
+orderId: 5
+gameId: 4
+salePrice: 24.99
+
+orderGameId: 9
+orderId: 1
+gameId: 2
+salePrice: 29.99
+
+--- Delete OrderGame ---
+Rows affected: 1
+
+--- OrderGames After Delete ---
+
+orderGameId: 2
+orderId: 2
+gameId: 2
+salePrice: 39.99
+
+orderGameId: 3
+orderId: 3
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 4
+orderId: 1
+gameId: 4
+salePrice: 19.99
+
+orderGameId: 5
+orderId: 2
+gameId: 1
+salePrice: 24.99
+
+orderGameId: 6
+orderId: 4
+gameId: 2
+salePrice: 29.99
+
+orderGameId: 7
+orderId: 4
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 8
+orderId: 5
+gameId: 4
+salePrice: 24.99
+
+orderGameId: 9
+orderId: 1
+gameId: 2
+salePrice: 29.99
+
+--- Publishers (Order By: Publisher Name) ---
+
+publisherId: 3
+publisherName: Ironclad Interactive
+
+publisherId: 2
+publisherName: Moonlight Games
+
+publisherId: 1
+publisherName: Pixel Forge Studios
+
+--- Publishers (Order By: Publisher ID) ---
+
+publisherId: 1
+publisherName: Pixel Forge Studios
+
+publisherId: 2
+publisherName: Moonlight Games
+
+publisherId: 3
+publisherName: Ironclad Interactive
+
+--- GameGenres (Order By: Game ID) ---
+
+gameGenreId: 1
+gameId: 1
+genreId: 1
+
+gameGenreId: 4
+gameId: 2
+genreId: 1
+
+gameGenreId: 2
+gameId: 2
+genreId: 2
+
+gameGenreId: 3
+gameId: 3
+genreId: 3
+
+gameGenreId: 5
+gameId: 4
+genreId: 2
+
+gameGenreId: 6
+gameId: 4
+genreId: 3
+
+--- GameGenres (Order By: Genre ID) ---
+
+gameGenreId: 1
+gameId: 1
+genreId: 1
+
+gameGenreId: 4
+gameId: 2
+genreId: 1
+
+gameGenreId: 2
+gameId: 2
+genreId: 2
+
+gameGenreId: 5
+gameId: 4
+genreId: 2
+
+gameGenreId: 3
+gameId: 3
+genreId: 3
+
+gameGenreId: 6
+gameId: 4
+genreId: 3
+
+--- GameGenres (Order By: GameGenre ID) ---
+
+gameGenreId: 1
+gameId: 1
+genreId: 1
+
+gameGenreId: 2
+gameId: 2
+genreId: 2
+
+gameGenreId: 3
+gameId: 3
+genreId: 3
+
+gameGenreId: 4
+gameId: 2
+genreId: 1
+
+gameGenreId: 5
+gameId: 4
+genreId: 2
+
+gameGenreId: 6
+gameId: 4
+genreId: 3
+
+--- Genres (Order By: Genre Name) ---
+
+genreId: 2
+genreName: Adventure
+description: Games focused on exploration and discovery
+
+genreId: 1
+genreName: RPG
+description: Role-playing games with character progression
+
+genreId: 4
+genreName: Simulation
+description: None
+
+genreId: 3
+genreName: Strategy
+description: Games emphasizing planning and tactical decisions
+
+--- Genres (Order By: Genre ID) ---
+
+genreId: 1
+genreName: RPG
+description: Role-playing games with character progression
+
+genreId: 2
+genreName: Adventure
+description: Games focused on exploration and discovery
+
+genreId: 3
+genreName: Strategy
+description: Games emphasizing planning and tactical decisions
+
+genreId: 4
+genreName: Simulation
+description: None
+
+--- Add User ---
+Rows affected: 1
+
+--- Users After Insert ---
+Total rows: 5
+
+userId: 1
+firstName: Alex
+lastName: Johnson
+userName: alexj
+email: alex@example.com
+billingAddress: 123 Main St
+city: Hillsboro
+country: USA
+
+userId: 2
+firstName: Taylor
+lastName: Smith
+userName: taylors
+email: taylor@example.com
+billingAddress: 456 Oak Ave
+city: Ottawa
+country: Canada
+
+userId: 3
+firstName: Jordan
+lastName: Brown
+userName: jordanb
+email: jordan@example.com
+billingAddress: 789 Pine Rd
+city: London
+country: UK
+
+userId: 4
+firstName: Casey
+lastName: Rivera
+userName: caseyr
+email: casey@example.com
+billingAddress: 18 Cedar St
+city: Salem
+country: USA
+
+userId: 5
+firstName: Morgan
+lastName: Lee
+userName: morganl
+email: morgan@example.com
+billingAddress: 42 Test St
+city: Portland
+country: USA
+
+--- Update User ---
+Rows affected: 1
+
+--- Users After Update ---
+Total rows: 5
+
+userId: 1
+firstName: Alex
+lastName: Johnson
+userName: alexj
+email: alex@example.com
+billingAddress: 123 Main St
+city: Portland
+country: USA
+
+userId: 2
+firstName: Taylor
+lastName: Smith
+userName: taylors
+email: taylor@example.com
+billingAddress: 456 Oak Ave
+city: Ottawa
+country: Canada
+
+userId: 3
+firstName: Jordan
+lastName: Brown
+userName: jordanb
+email: jordan@example.com
+billingAddress: 789 Pine Rd
+city: London
+country: UK
+
+userId: 4
+firstName: Casey
+lastName: Rivera
+userName: caseyr
+email: casey@example.com
+billingAddress: 18 Cedar St
+city: Salem
+country: USA
+
+userId: 5
+firstName: Morgan
+lastName: Lee
+userName: morganl
+email: morgan@example.com
+billingAddress: 42 Test St
+city: Portland
+country: USA
+
+--- Delete User ---
+Rows affected: 1
+
+--- Users After Delete ---
+Total rows: 4
+
+userId: 1
+firstName: Alex
+lastName: Johnson
+userName: alexj
+email: alex@example.com
+billingAddress: 123 Main St
+city: Portland
+country: USA
+
+userId: 2
+firstName: Taylor
+lastName: Smith
+userName: taylors
+email: taylor@example.com
+billingAddress: 456 Oak Ave
+city: Ottawa
+country: Canada
+
+userId: 3
+firstName: Jordan
+lastName: Brown
+userName: jordanb
+email: jordan@example.com
+billingAddress: 789 Pine Rd
+city: London
+country: UK
+
+userId: 4
+firstName: Casey
+lastName: Rivera
+userName: caseyr
+email: casey@example.com
+billingAddress: 18 Cedar St
+city: Salem
+country: USA
+
+--- Add Game ---
+Rows affected: 1
+
+--- Games After Insert ---
+Total rows: 6
+
+gameId: 1
+publisherId: 1
+gameName: Shadow Realms
+releaseDate: 2024-03-15
+price: 29.99
+
+gameId: 2
+publisherId: 2
+gameName: Starbound Trails
+releaseDate: 2023-08-22
+price: 39.99
+
+gameId: 3
+publisherId: 3
+gameName: Dungeon Keepers
+releaseDate: 2025-01-10
+price: 19.99
+
+gameId: 4
+publisherId: 1
+gameName: Ember Coast
+releaseDate: 2026-02-12
+price: 24.99
+
+gameId: 5
+publisherId: 2
+gameName: Silent Orbit
+releaseDate: None
+price: 14.99
+
+gameId: 6
+publisherId: 1
+gameName: Test Game
+releaseDate: None
+price: 24.99
+
+--- Update Game ---
+Rows affected: 1
+
+--- Games After Update ---
+Total rows: 6
+
+gameId: 1
+publisherId: 1
+gameName: Shadow Realms
+releaseDate: 2024-03-15
+price: 34.99
+
+gameId: 2
+publisherId: 2
+gameName: Starbound Trails
+releaseDate: 2023-08-22
+price: 39.99
+
+gameId: 3
+publisherId: 3
+gameName: Dungeon Keepers
+releaseDate: 2025-01-10
+price: 19.99
+
+gameId: 4
+publisherId: 1
+gameName: Ember Coast
+releaseDate: 2026-02-12
+price: 24.99
+
+gameId: 5
+publisherId: 2
+gameName: Silent Orbit
+releaseDate: None
+price: 14.99
+
+gameId: 6
+publisherId: 1
+gameName: Test Game
+releaseDate: None
+price: 24.99
+
+--- Delete Game ---
+Rows affected: 1
+
+--- Games After Delete ---
+Total rows: 5
+
+gameId: 1
+publisherId: 1
+gameName: Shadow Realms
+releaseDate: 2024-03-15
+price: 34.99
+
+gameId: 2
+publisherId: 2
+gameName: Starbound Trails
+releaseDate: 2023-08-22
+price: 39.99
+
+gameId: 3
+publisherId: 3
+gameName: Dungeon Keepers
+releaseDate: 2025-01-10
+price: 19.99
+
+gameId: 4
+publisherId: 1
+gameName: Ember Coast
+releaseDate: 2026-02-12
+price: 24.99
+
+gameId: 5
+publisherId: 2
+gameName: Silent Orbit
+releaseDate: None
+price: 14.99
+
+--- Add Genre ---
+Rows affected: 1
+
+--- Genres After Insert ---
+Total rows: 5
+
+genreId: 1
+genreName: RPG
+description: Role-playing games with character progression
+
+genreId: 2
+genreName: Adventure
+description: Games focused on exploration and discovery
+
+genreId: 3
+genreName: Strategy
+description: Games emphasizing planning and tactical decisions
+
+genreId: 4
+genreName: Simulation
+description: None
+
+genreId: 5
+genreName: Puzzle
+description: None
+
+--- Update Genre ---
+Rows affected: 1
+
+--- Genres After Update ---
+Total rows: 5
+
+genreId: 1
+genreName: RPG
+description: Updated RPG description
+
+genreId: 2
+genreName: Adventure
+description: Games focused on exploration and discovery
+
+genreId: 3
+genreName: Strategy
+description: Games emphasizing planning and tactical decisions
+
+genreId: 4
+genreName: Simulation
+description: None
+
+genreId: 5
+genreName: Puzzle
+description: None
+
+--- Delete Genre ---
+Rows affected: 1
+
+--- Genres After Delete ---
+Total rows: 4
+
+genreId: 1
+genreName: RPG
+description: Updated RPG description
+
+genreId: 2
+genreName: Adventure
+description: Games focused on exploration and discovery
+
+genreId: 3
+genreName: Strategy
+description: Games emphasizing planning and tactical decisions
+
+genreId: 4
+genreName: Simulation
+description: None
+
+--- Add CartGame ---
+Rows affected: 1
+
+--- CartGames After Insert ---
+Total rows: 7
+
+cartGameId: 1
+cartId: 1
+gameId: 2
+
+cartGameId: 2
+cartId: 2
+gameId: 3
+
+cartGameId: 3
+cartId: 3
+gameId: 1
+
+cartGameId: 4
+cartId: 1
+gameId: 5
+
+cartGameId: 5
+cartId: 2
+gameId: 5
+
+cartGameId: 6
+cartId: 3
+gameId: 4
+
+cartGameId: 7
+cartId: 1
+gameId: 3
+
+--- Update CartGame ---
+Rows affected: 1
+
+--- CartGames After Update ---
+Total rows: 7
+
+cartGameId: 1
+cartId: 1
+gameId: 1
+
+cartGameId: 2
+cartId: 2
+gameId: 3
+
+cartGameId: 3
+cartId: 3
+gameId: 1
+
+cartGameId: 4
+cartId: 1
+gameId: 5
+
+cartGameId: 5
+cartId: 2
+gameId: 5
+
+cartGameId: 6
+cartId: 3
+gameId: 4
+
+cartGameId: 7
+cartId: 1
+gameId: 3
+
+--- Delete CartGame ---
+Rows affected: 1
+
+--- CartGames After Delete ---
+Total rows: 6
+
+cartGameId: 1
+cartId: 1
+gameId: 1
+
+cartGameId: 2
+cartId: 2
+gameId: 3
+
+cartGameId: 3
+cartId: 3
+gameId: 1
+
+cartGameId: 4
+cartId: 1
+gameId: 5
+
+cartGameId: 5
+cartId: 2
+gameId: 5
+
+cartGameId: 6
+cartId: 3
+gameId: 4
+
+--- Add GameGenre ---
+Rows affected: 1
+
+--- GameGenres After Insert ---
+Total rows: 7
+
+gameGenreId: 1
+gameId: 1
+genreId: 1
+
+gameGenreId: 2
+gameId: 2
+genreId: 2
+
+gameGenreId: 3
+gameId: 3
+genreId: 3
+
+gameGenreId: 4
+gameId: 2
+genreId: 1
+
+gameGenreId: 5
+gameId: 4
+genreId: 2
+
+gameGenreId: 6
+gameId: 4
+genreId: 3
+
+gameGenreId: 7
+gameId: 1
+genreId: 2
+
+--- Update GameGenre ---
+Rows affected: 1
+
+--- GameGenres After Update ---
+Total rows: 7
+
+gameGenreId: 1
+gameId: 1
+genreId: 3
+
+gameGenreId: 2
+gameId: 2
+genreId: 2
+
+gameGenreId: 3
+gameId: 3
+genreId: 3
+
+gameGenreId: 4
+gameId: 2
+genreId: 1
+
+gameGenreId: 5
+gameId: 4
+genreId: 2
+
+gameGenreId: 6
+gameId: 4
+genreId: 3
+
+gameGenreId: 7
+gameId: 1
+genreId: 2
+
+--- Delete GameGenre ---
+Rows affected: 1
+
+--- GameGenres After Delete ---
+Total rows: 6
+
+gameGenreId: 1
+gameId: 1
+genreId: 3
+
+gameGenreId: 2
+gameId: 2
+genreId: 2
+
+gameGenreId: 3
+gameId: 3
+genreId: 3
+
+gameGenreId: 4
+gameId: 2
+genreId: 1
+
+gameGenreId: 5
+gameId: 4
+genreId: 2
+
+gameGenreId: 6
+gameId: 4
+genreId: 3
+
+--- Resetting database to default state ---
+Database reset successfully.
+
+--- OrderGames After Reset ---
+Total rows: 8
+
+orderGameId: 1
+orderId: 1
+gameId: 1
+salePrice: 29.99
+
+orderGameId: 2
+orderId: 2
+gameId: 2
+salePrice: 39.99
+
+orderGameId: 3
+orderId: 3
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 4
+orderId: 1
+gameId: 4
+salePrice: 19.99
+
+orderGameId: 5
+orderId: 2
+gameId: 1
+salePrice: 24.99
+
+orderGameId: 6
+orderId: 4
+gameId: 2
+salePrice: 29.99
+
+orderGameId: 7
+orderId: 4
+gameId: 3
+salePrice: 19.99
+
+orderGameId: 8
+orderId: 5
+gameId: 4
+salePrice: 24.99
+
+--- Users After Reset ---
+Total rows: 4
+
+userId: 1
+firstName: Alex
+lastName: Johnson
+userName: alexj
+email: alex@example.com
+billingAddress: 123 Main St
+city: Hillsboro
+country: USA
+
+userId: 2
+firstName: Taylor
+lastName: Smith
+userName: taylors
+email: taylor@example.com
+billingAddress: 456 Oak Ave
+city: Ottawa
+country: Canada
+
+userId: 3
+firstName: Jordan
+lastName: Brown
+userName: jordanb
+email: jordan@example.com
+billingAddress: 789 Pine Rd
+city: London
+country: UK
+
+userId: 4
+firstName: Casey
+lastName: Rivera
+userName: caseyr
+email: casey@example.com
+billingAddress: 18 Cedar St
+city: Salem
+country: USA
+
+--- Games After Reset ---
+Total rows: 5
+
+gameId: 1
+publisherId: 1
+gameName: Shadow Realms
+releaseDate: 2024-03-15
+price: 29.99
+
+gameId: 2
+publisherId: 2
+gameName: Starbound Trails
+releaseDate: 2023-08-22
+price: 39.99
+
+gameId: 3
+publisherId: 3
+gameName: Dungeon Keepers
+releaseDate: 2025-01-10
+price: 19.99
+
+gameId: 4
+publisherId: 1
+gameName: Ember Coast
+releaseDate: 2026-02-12
+price: 24.99
+
+gameId: 5
+publisherId: 2
+gameName: Silent Orbit
+releaseDate: None
+price: 14.99
+
+--- Genres After Reset ---
+Total rows: 4
+
+genreId: 1
+genreName: RPG
+description: Role-playing games with character progression
+
+genreId: 2
+genreName: Adventure
+description: Games focused on exploration and discovery
+
+genreId: 3
+genreName: Strategy
+description: Games emphasizing planning and tactical decisions
+
+genreId: 4
+genreName: Simulation
+description: None
+
+--- CartGames After Reset ---
+Total rows: 6
+
+cartGameId: 1
+cartId: 1
+gameId: 2
+
+cartGameId: 2
+cartId: 2
+gameId: 3
+
+cartGameId: 3
+cartId: 3
+gameId: 1
+
+cartGameId: 4
+cartId: 1
+gameId: 5
+
+cartGameId: 5
+cartId: 2
+gameId: 5
+
+cartGameId: 6
+cartId: 3
+gameId: 4
+
+--- GameGenres After Reset ---
+Total rows: 6
+
+gameGenreId: 1
+gameId: 1
+genreId: 1
+
+gameGenreId: 2
+gameId: 2
+genreId: 2
+
+gameGenreId: 3
+gameId: 3
+genreId: 3
+
+gameGenreId: 4
+gameId: 2
+genreId: 1
+
+gameGenreId: 5
+gameId: 4
+genreId: 2
+
+gameGenreId: 6
+gameId: 4
+genreId: 3
